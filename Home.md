@@ -19,8 +19,9 @@ React 주제로 연구회를 진행합니다.
 
 2018.04.23
  - JavaScript 예제 코드가 필요하다. (JS 및 ES 이해를 위해)
- - JS 관련 URL 공유하기
+ - JS 관련 URL 공유하기. 일반적인 JavaScript 관련 정보는 꾸준히 
  - `Readme.md`에는 지식.
+ - `http://insanehong.kr/`
 
 ``` Readme.md 로 보낼 것.
 순수 함수(Pure Function)
