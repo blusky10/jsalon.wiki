@@ -31,7 +31,7 @@ React 주제로 연구회를 진행합니다.
 
 <br>
 2018.04.30(17:00 ~ 18:)
-- Spread Operator 가 안된것은 Node 버전 문제 였음.
+  - Spread Operator 가 안된것은 Node 버전 문제 였음.
   - 7.x -> 8.x 로 버전 변경하니 정상 동작 했음.
  - compose 예제 소스 좀 더 보고 확인해보자.
  - function 예제 소스 좀더 보고 확인해보자.
