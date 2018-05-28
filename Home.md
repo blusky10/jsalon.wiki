@@ -8,6 +8,7 @@ React 주제로 연구회를 진행합니다.
 ## 환경
 개발에 필요한 환경을 나열합니다. (변경 중)
  - Visual Studio Code
+ - 교재 저자 github : https://github.com/enshahar/learning-react-kor
 
 ## 진행
 2018.04.16
